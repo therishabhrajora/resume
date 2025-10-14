@@ -1,3 +1,5 @@
+import Achievements from "./Achievements";
+import Activities from "./Achievements";
 import "./App.css";
 import Certificates from "./Certificates";
 import Education from "./Education";
@@ -18,6 +20,7 @@ function App() {
         <Experience />
         <Skills />
         <Certificates />
+        <Achievements />
       </div>
     </>
   );

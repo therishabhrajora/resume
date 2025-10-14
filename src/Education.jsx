@@ -19,7 +19,7 @@ function Education() {
             </div>
             <div>
               <div className="text-base font-Vollkorn font-semibold">
-                <div className="text-right"> Nov. 2020 - Jun 2023</div>
+                <div className="text-right"> 2020 - 2023</div>
               </div>
               <div className="italic font-mono text-right">CGPA : 8.227</div>
             </div>
@@ -34,7 +34,7 @@ function Education() {
             </div>
             <div>
               <div className="text-base  font-Vollkorn  font-semibold">
-                <div className="text-right">April 2024 - Oct. 2024</div>
+                <div className="text-right">2024 - 2024</div>
               </div>
               <div className="italic font-mono text-right">
                 Ghaziabad, Utter Pradesh
@@ -57,7 +57,7 @@ function Education() {
             </div>
             <div>
               <div className="text-base font-Vollkorn font-semibold">
-                <div className="text-right">Oct. 2024 - Present</div>
+                <div className="text-right">2024 - Present</div>
               </div>
               <div className="italic font-mono text-right">CGPA (SEM I) : 8.2</div>
             </div>

@@ -53,7 +53,8 @@ function Introduction() {
             </div>
           </div>
         </div>
-        <div className="m-4">I’m a full stack developer who enjoys building web apps from start to finish. I work with tools like React, Spring Boot, and MySQL. I’m comfortable creating APIs, handling user login systems, and deploying apps using Docker. I like solving problems, learning new things, and writing clean, easy-to-understand code that works well for users.</div>
+       <div className="m-4">I’m a full stack developer who enjoys building web apps from start to finish. I work with tools like React, Spring Boot, and MySQL. I’m comfortable creating APIs, handling user login systems, and deploying apps using Docker. I like solving problems, learning new things, and writing clean, easy-to-understand code that works well for users.</div>
+        {/* <div className="m-4">MCA student with experience in databases (MySQL, MongoDB), API testing (Postman), and backend technologies. Skilled in troubleshooting, system support, and problem-solving with hands-on knowledge of web applications and data management.</div> */}
       </div>
     </>
   );

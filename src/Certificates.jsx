@@ -4,7 +4,7 @@ function Certificates() {
       <div className="font-serif font-semibold text-xl border-b border-t bg-gray-200 text-center border-black">
         Certificates
       </div>
-      <div className=" flex items-start flex-col  ">
+      <div className=" flex items-start flex-col  mb-4">
         <div className="">
           <span className="font-mono italic mr-2 hover:underline ml-2 font-bold underline text-lg text-blue-700">
             <a href="https://drive.google.com/file/d/1vv83W-b3lAoqBX7pcYnpO0gL530ql9Vj/view?usp=sharing">Link</a>

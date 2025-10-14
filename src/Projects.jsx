@@ -61,6 +61,21 @@ function Projects() {
           </div>
           <div className="px-10 py-2">
             <li>
+              Built backend APIs for authentication, inventory, and order
+              placement.
+            </li>
+            <li>
+              Tested APIs using <strong>Postman</strong> and ensured secure data
+              flow.
+            </li>
+            <li>
+              Managed data storage and retrieval with{" "}
+              <strong>MySQL database</strong>.
+            </li>
+            <li>
+              Integrated filtering/search features to optimize performance.
+            </li>
+            {/* <li>
               <b>Developed a full-stack web application</b> for purchasing
               medical scrubs, targeting healthcare professionals with
               role-specific uniform needs and a clean, intuitive UI.
@@ -79,7 +94,7 @@ function Projects() {
               <b>Built robust backend APIs</b> for order placement, inventory
               updates, and cart functionality; connected to a MySQL database for
               persistent storage and transactional integrity.
-            </li>
+            </li> */}
           </div>
         </div>
         <div className="">
@@ -99,29 +114,49 @@ function Projects() {
               </div>
             </div>
             <div className="text-base  font-Vollkorn font-semibold">
-              <div className="text-right">Aug 2025 ( under development )</div>
+              <div className="text-right">Aug 2025 - Sept 2025</div>
             </div>
           </div>
           <div className="px-10 py-2">
-            <li>
+            {/* <li>
               Supports <b>real-time one-to-one</b> and group messaging using
               <b>WebSockets.</b>
             </li>
-            <li>Maintains persistent <b>chat history and user data</b> in MongoDB.</li>
             <li>
-              Offers typing indicators, live updates, and <b> responsive UI </b>for
-              smooth user experience.
+              Maintains persistent <b>chat history and user data</b> in MongoDB.
             </li>
             <li>
-              Optimized with scalable WebSocket handling to <b> support multiple
-              concurrent users.</b>
+              Offers typing indicators, live updates, and <b> responsive UI </b>
+              for smooth user experience.
             </li>
             <li>
-              Provides <b>secure authentication </b> & authorization using JWT and
-             <b> Spring Security.</b>
+              Optimized with scalable WebSocket handling to{" "}
+              <b> support multiple concurrent users.</b>
             </li>
             <li>
-              Containerized with <b> Docker for easy deployment </b> and portability.
+              Provides <b>secure authentication </b> & authorization using JWT
+              and
+              <b> Spring Security.</b>
+            </li>
+            <li>
+              Containerized with <b> Docker for easy deployment </b> and
+              portability.
+            </li> */}
+
+            <li>
+              Implemented secure authentication with JWT and Spring Security.
+            </li>
+            <li>
+              Debugged and optimized WebSocket handling for smooth real-time
+              messaging.
+            </li>
+            <li>
+              Maintained database queries for persistent chat history in{" "}
+              <strong>MongoDB</strong>.
+            </li>
+            <li>
+              Containerized with <strong>Docker</strong> for simplified
+              deployment and support.
             </li>
           </div>
         </div>
