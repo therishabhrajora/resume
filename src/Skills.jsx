@@ -2,65 +2,53 @@ function Skills() {
   return (
     <>
       <div>
-        <div className="font-serif font-semibold text-xl border-b border-t bg-gray-200 text-center border-black">
+        <div className="  font-semibold text-xl border-b      border-black">
           Technical Skills
         </div>
-        <div className=" w-[100%] px-5 py-1 mb-4 list-none">
-          <li className="capitalize">
-            <strong>Databases:</strong> MySQL, Microsoft SQL Server, MongoDB
-          </li>
-          <li className="capitalize">
-            <strong>API Testing Tools:</strong> Postman, Swagger
-          </li>
-          <li className="capitalize">
-            <strong>Analytical Tools:</strong> MS Excel, Google Sheets
-          </li>
-          <li className="capitalize">
-            <strong>Languages:</strong> Java (Core + Advanced), SQL, JavaScript,
-            HTML5, CSS3
-          </li>
-          <li className="capitalize">
-            <strong>Frameworks/Technologies:</strong> Spring Boot, Hibernate,
-            Servlets, React.js
-          </li>
-          <li className="capitalize">
-            <strong>Developer Tools:</strong> IntelliJ IDEA, Eclipse, VS Code,
-            Git, Docker
-          </li>
-          <li className="capitalize">
-            <strong>Deployment:</strong> Netlify, Vercel, Render
-          </li>
+        <div className=" w-[100%] px-5 py-1">
+          <div className=" w-[100%] capitalize  py-2  ">
+            <div>
+              <b className="font-semibold">Languages:</b> Java, SQL, JavaScript
+            </div>
+            <div>
+              <b className="font-semibold">Frontend:</b> HTML5, CSS3, React.js
+            </div>
+            <div>
+              <b className="font-semibold">Architecture & Concepts:</b> MVC Architecture, REST APIs,
+               CRUD Operations, Exception Handling
+            </div>
+            <div>
+              <b className="font-semibold">Backend:</b> Spring Boot, Spring
+            </div>
+            <div>
+              <b className="font-semibold">Database:</b> MySQL
+            </div>
+            <div>
+              <b className="font-semibold">Tools:</b> Git, Docker, Postman, VS Code
+            </div>
+            <div>
+              <b className="font-semibold">Deployment:</b> Netlify, Render
+            </div>
+          </div>
         </div>
-        <div className="font-serif font-semibold text-xl border-b border-t bg-gray-200 text-center border-black">
+        {/* <div className="  font-semibold text-xl border-b       border-black">
           Soft Skills
         </div>
-        <div className=" w-[100%] px-5 py-1 list-none">
-          <div>
-            <b>Communication</b> :Can explain technical ideas clearly to both
-            technical and non-technical people
+        <div className=" w-[100%] px-5 py-1  ">
+          <div className=" w-[100%] capitalize flex gap-32 px-10 py-2  ">
+            <div>
+              <li> Strong Communication</li>
+              <li> Problem-Solving </li>
+            </div>
+            <div>
+              <li>Adaptability & Learning Mindset </li>
+              <li>Teamwork </li>
+            </div>
+            <div>
+              <li>Time Management </li>
+            </div>
           </div>
-          <div>
-            <b> Problem-Solving:</b> Comfortable tackling coding challenges
-          </div>
-          <div>
-            <b>Time Management: </b> Meets project deadlines,Handles multiple
-            features/modules simultaneously
-          </div>
-          <div>
-            <b>Adaptability & Learning Mindset: </b>Learns new frameworks/tools
-            as needed
-          </div>
-          <div>
-            <b>Teamwork: </b>Works well in group projects or GitHub
-            collaborations.
-          </div>
-
-          {/* <li>Analytical Thinking & Troubleshooting</li>
-          <li>Clear Communication with Technical/Non-technical Users</li>
-          <li>Customer Service Mindset</li>
-          <li>Adaptability & Fast Learning</li>
-          <li>Team Collaboration</li> */}
-        </div>
+        </div> */}
       </div>
     </>
   );

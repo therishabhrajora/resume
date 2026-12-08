@@ -1,47 +1,26 @@
 function Certificates() {
   return (
     <div>
-      <div className="font-serif font-semibold text-xl border-b border-t bg-gray-200 text-center border-black">
+      <div className=" font-semibold text-xl border-b       border-black">
         Certificates
       </div>
-      <div className=" flex items-start flex-col  mb-4">
+      <div className=" flex items-start flex-col">
         <div className="">
-          <span className="font-mono italic mr-2 hover:underline ml-2 font-bold underline text-lg text-blue-700">
-            <a href="https://drive.google.com/file/d/1vv83W-b3lAoqBX7pcYnpO0gL530ql9Vj/view?usp=sharing">Link</a>
-          </span>
-          <span className="text-base  font-bold">
-            Java Full Stack Development:
-          </span>
-          <span className="italic font-mono ml-2">
-           Learn build responsive and interactive
-            websites using frontend framework like React.js and for backend
-            SpringBoot.
+          <span className="mr-2 hover:underline ml-2  text-lg text-blue-700 no-underline">
+            <a className="no-underline text-black" href="https://drive.google.com/file/d/1vv83W-b3lAoqBX7pcYnpO0gL530ql9Vj/view?usp=sharing">
+              {" "}
+              Java Full Stack Development Certification – Ducat India
+            </a>
           </span>
         </div>
-        <div className="">
-          <span className="font-mono italic mr-2 hover:underline ml-2 font-bold underline text-lg text-blue-700">
-            <a href="https://drive.google.com/file/d/1bWRrFPJylYaJBwpt1pim9oSSorNaAUFd/view?usp=sharing">Link</a>
-          </span>
-          <span className="text-base font-bold">
-            Introduction to python:
-          </span>
-          <span className="italic font-mono ml-2">
-            Learn about python basics to advanced.
+        <div className=" no-underline">
+          <span className="mr-2 ml-2  text-lg text-blue-700">
+            <a className="no-underline text-black" href="https://drive.google.com/file/d/1YSL-ieMALFK30sXtB3qkAa1rWHRNizTs/view?usp=sharing">
+              {" "}
+              Responsive Web Designing Certification – HTML & CSS
+            </a>
           </span>
         </div>
-        <div className="">
-          <span className="font-mono italic mr-2 hover:underline ml-2 font-bold underline text-lg text-blue-700">
-            <a href="https://drive.google.com/file/d/1YSL-ieMALFK30sXtB3qkAa1rWHRNizTs/view?usp=sharing">Link</a>
-          </span>
-          <span className="text-base font-bold">
-            Responsive Web Designing:
-          </span>
-          <span className="italic font-mono ml-2">
-            build responvive website using HTML ,CSS.
-          </span>
-        </div>
-        
-        
       </div>
     </div>
   );

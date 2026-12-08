@@ -1,162 +1,90 @@
 function Projects() {
   return (
     <div>
-      <div className="font-serif font-semibold text-xl border-t border-b bg-gray-200 text-center border-black">
+      <div className="  font-semibold text-xl   border-b     border-black">
         Projects
       </div>
       <div className=" w-[100%] space-y-5 py-4">
-        {/* <div className="">
-          <div className="flex justify-between">
-            <div>
-              <span className="font-mono italic mr-2 hover:underline text-blue-700">
-                <a href="">Link</a>
-              </span>
-              <span className="text-base font-serif font-semibold">
-                HealthBot
-              </span>
-              &nbsp;|&nbsp;
-              <span className="italic font-mono">
-                Java, Spring Boot, Spring AI, OpenAI API
-              </span>
-            </div>
-            <div className="text-base  font-Vollkorn font-semibold">
-              <div className="text-right">June 2025 - July 2025</div>
-            </div>
-          </div>
-          <div className="px-10 py-2">
-            <li>
-              <b>
-                {" "}
-                Developed an AI-powered chatbot that answers general health{" "}
-              </b>
-              related questions using natural language processing via OpenAI.
-            </li>
-            <li>
-              <b>Integrated Spring AI</b> to handle prompt engineering and
-              deliver safe, informative, real-time responses through RESTful
-              APIs.
-            </li>
-          </div>
-        </div> */}
-
         <div className="">
           <div className="flex justify-between">
             <div className="space-x-5">
-              <span className="text-base font-serif font-semibold">
-                RamYa Srubs shopping website
+              <span className="text-base font-semibold">
+                MoneySpendWise: AI-Driven Financial Tracker
               </span>
-              &nbsp;|&nbsp;
-              <span className="italic font-mono">
-                java, Spring Boot, MySQL, reactjs
+              &nbsp;|
+              <span className="">
+              Java, Spring Boot, Spring Security, JWT, MongoDB, AI Integration
               </span>
-              <div className="text-lg font-mono italic mr-2 hover:underline font-bold underline text-blue-700">
-                <a href="https://ramyascrubs.netlify.app/" className="ml-5">
+              <span className="text-sm  hover:underline font-bold underline text-blue-700">
+                <a href="https://moneyspendwise.netlify.app/" className="ml-2">
                   Link
                 </a>
-              </div>
+              </span>
             </div>
-            <div className="text-base  font-Vollkorn font-semibold">
-              <div className="text-right">April 2025 - june 2025</div>
+            <div className="text-base font-semibold">
+              <div className="text-right">June 2026 - Aug 2026</div>
             </div>
           </div>
           <div className="px-10 py-2">
             <li>
-              Built backend APIs for authentication, inventory, and order
-              placement.
+              Developed an AI-powered personal finance management system using
+               Spring Boot and ReactJS, utilizing JWT (JSON Web Tokens) to secure
+              user registration.
             </li>
             <li>
-              Tested APIs using <strong>Postman</strong> and ensured secure data
-              flow.
+              Implemented robust security architectures including  field-level data encryption 
+              and BCrypt password hashing to strictly guarantee the confidentiality of sensitive financial transactions.
             </li>
             <li>
-              Managed data storage and retrieval with{" "}
-              <strong>MySQL database</strong>.
+              Integrated an AI predictive analytics engine to parse natural spending habits, auto-categorize
+              unstructured inputs, and provide dynamic, automated monthly financial budget summaries.
             </li>
             <li>
-              Integrated filtering/search features to optimize performance.
+              Engineered an interactive AI financial chatbot utilizing AI tools 
+              and Spring AI ChatClient, allowing users to converse naturally with an assistant to log data,
+              query historical habits, and fetch live budgeting advice without reload lags.
             </li>
-            {/* <li>
-              <b>Developed a full-stack web application</b> for purchasing
-              medical scrubs, targeting healthcare professionals with
-              role-specific uniform needs and a clean, intuitive UI.
-            </li>
-            <li>
-              <b>Integrated product catalog features</b> including filtering by
-              size, color, gender, and profession-specific categories, ensuring
-              efficient product discovery.
-            </li>
-            <li>
-              <b>Implemented secure user authentication and authorization</b>{" "}
-              using Spring Security, allowing for customer registration, login,
-              and admin-level inventory management.
-            </li>
-            <li>
-              <b>Built robust backend APIs</b> for order placement, inventory
-              updates, and cart functionality; connected to a MySQL database for
-              persistent storage and transactional integrity.
-            </li> */}
           </div>
         </div>
+
         <div className="">
           <div className="flex justify-between">
             <div className="space-x-5">
-              <span className="text-base font-serif font-semibold">
-                Charcha: Chat Application
+              <span className="text-base font-semibold">
+                iAttend : The Attendance Manager
               </span>
               &nbsp;|&nbsp;
-              <span className="italic font-mono">
-                java, Spring Boot, Mongodb, reactjs, WebSockets
-              </span>
-              <div className="text-lg font-mono italic mr-2 hover:underline font-bold underline text-blue-700">
-                <a href="https://charchabot.onrender.com" className="ml-5">
+              <span className="   ">Java | Spring Boot | MySQL | React.js</span>
+              <span className="text-sm   mr-2 hover:underline font-bold underline text-blue-700">
+              
+                <a
+                href="https://iattendapp.netlify.app/"
+                className="ml-5"
+                >
                   Link
                 </a>
-              </div>
+              </span>
             </div>
-            <div className="text-base  font-Vollkorn font-semibold">
-              <div className="text-right">Aug 2025 - Sept 2025</div>
+            <div className="text-base font-semibold">
+              <div className="text-right">Sept 2025 - Oct 2025</div>
             </div>
           </div>
-          <div className="px-10 py-2">
-            {/* <li>
-              Supports <b>real-time one-to-one</b> and group messaging using
-              <b>WebSockets.</b>
+          <div className="px-10">
+            <li>
+              Developed a full-stack Attendance Management System to automate
+              student and teacher attendance tracking.
             </li>
             <li>
-              Maintains persistent <b>chat history and user data</b> in MongoDB.
+              Implemented secure authentication using JWT and role-based
+              dashboards for Admin and Teachers.
             </li>
             <li>
-              Offers typing indicators, live updates, and <b> responsive UI </b>
-              for smooth user experience.
+              Designed RESTful APIs for user registration, login, attendance
+              marking, and report generation
             </li>
             <li>
-              Optimized with scalable WebSocket handling to{" "}
-              <b> support multiple concurrent users.</b>
-            </li>
-            <li>
-              Provides <b>secure authentication </b> & authorization using JWT
-              and
-              <b> Spring Security.</b>
-            </li>
-            <li>
-              Containerized with <b> Docker for easy deployment </b> and
-              portability.
-            </li> */}
-
-            <li>
-              Implemented secure authentication with JWT and Spring Security.
-            </li>
-            <li>
-              Debugged and optimized WebSocket handling for smooth real-time
-              messaging.
-            </li>
-            <li>
-              Maintained database queries for persistent chat history in{" "}
-              <strong>MongoDB</strong>.
-            </li>
-            <li>
-              Containerized with <strong>Docker</strong> for simplified
-              deployment and support.
+              Integrated data visualization to display attendance trends,
+              top-performing students, and absentee patterns.
             </li>
           </div>
         </div>

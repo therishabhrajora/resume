@@ -10,6 +10,7 @@ export default {
         crimson: ['"Crimson Text"', 'serif'],
         Courgette: ['"Courgette"', 'serif'],
         Vollkorn: ['"Vollkorn"', 'serif'],
+        sans: ['Inter', 'sans-serif', 'System-ui'],
       },
     },
   },

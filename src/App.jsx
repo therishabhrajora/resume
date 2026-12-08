@@ -12,15 +12,18 @@ import Skills from "./Skills";
 function App() {
   return (
     <>
-      <div className="flex flex-col gap-2">
+      <div className="w-[100%] flex flex-col gap-2 font-sans">
         <Introduction />
-        <Education />
-        <RelavantWork />
-        <Projects />
-        <Experience />
-        <Skills />
-        <Certificates />
-        <Achievements />
+        <div className="">
+          <Education />
+          <Experience />
+          <Projects />
+          <Skills />
+          <RelavantWork />
+          <Certificates />
+          {/* <Achievements /> */}
+
+        </div>
       </div>
     </>
   );
