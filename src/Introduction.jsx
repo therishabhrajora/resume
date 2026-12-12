@@ -6,7 +6,7 @@ function Introduction() {
   return (
     <>
       <div className="">
-        <div className="uppercase text-center text-6xl font-sans">rishabh rajora</div>
+        <div className="uppercase text-center text-5xl font-bold font-sans">rishabh rajora</div>
         <div className="flex flex-col items-center text-sm">
           <div className="flex flex-col items-center gap-2 text-blue-600">
             <div className="flex gap-2">
@@ -21,7 +21,7 @@ function Introduction() {
                 </a>
               </div>
             </div>
-            <div className="flex gap-3">
+            <div className="flex gap-4">
               <div className="flex items-center gap-1">
                 <FaGithub />
                 <a
@@ -57,11 +57,11 @@ function Introduction() {
 
 
       </div>
-      <div className="mt-4">
+      <div className="mt-2">
         {/* <div className="font-semibold text-lg border-b      border-black">
             Summary
           </div> */}
-        <div className="my-2 ml-4">
+        <div className="mx-4">
 
           Java Full Stack Developer with hands-on experience and a strong foundation in Java, Spring Boot, RESTful APIs, React.js, JavaScript, and MySQL. Skilled in developing scalable backend applications, designing REST APIs, implementing authentication and authorization, and integrating frontend and backend systems. Good understanding of OOP concepts, database design, problem-solving, and software development practices. Passionate about building efficient, maintainable applications and continuously learning modern technologies to deliver business-oriented solutions.
 

@@ -8,26 +8,30 @@ function Skills() {
         <div className=" w-[100%] px-5 py-1">
           <div className=" w-[100%] capitalize  py-2  ">
             <div>
-              <b className="font-semibold">Languages:</b> Java, SQL, JavaScript
+              <b className="font-semibold">Languages:</b> Java, SQL, JavaScript,REST APIs, OOPs concepts
+              CRUD Operations, Exception Handling,Microservices, Collections Framework, MultiThreading, Java 8+
             </div>
             <div>
-              <b className="font-semibold">Frontend:</b> HTML5, CSS3, React.js
+              <b className="font-semibold">Frontend:</b> HTML5, CSS3, React.js, Tailwind, Bootstrap, Redux, Toolkit, React Router,
             </div>
             <div>
-              <b className="font-semibold">Architecture & Concepts:</b> MVC Architecture, REST APIs,
-               CRUD Operations, Exception Handling
+              <b className="font-semibold">Architecture & Concepts:</b> MVC Architecture, Design Pattern , Data Structurees& Algorithms, RestFull API Integrations.
             </div>
             <div>
-              <b className="font-semibold">Backend:</b> Spring Boot, Spring
+              <b className="font-semibold">Backend:</b> Spring Boot, Spring, JWt, Spring Data Jpa, Hibernate, JDBC, Maven
             </div>
             <div>
-              <b className="font-semibold">Database:</b> MySQL
+              <b className="font-semibold">Database:</b> MySQL,MongoDb,MySql,PostgreSQL,
             </div>
             <div>
-              <b className="font-semibold">Tools:</b> Git, Docker, Postman, VS Code
+              <b className="font-semibold">Tools:</b> Git, Docker, Postman, VS Code, IntelliJ Idea, GitHub, Swagger
             </div>
             <div>
-              <b className="font-semibold">Deployment:</b> Netlify, Render
+              <b className="font-semibold">Deployment:</b> Netlify, Render, Vercel
+            </div>
+            <div>
+              <b className="font-semibold">Ai & Integration:</b> • GitHub Copilot, Cursor, ChatGPT,Spring AI, OpenAI API, Gemini API, LangChain, RAG (Retrieval-Augmented Generation), AI Chatbot UI,
+
             </div>
           </div>
         </div>
